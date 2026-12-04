@@ -1,8 +1,8 @@
 {
-  "report_date": "11/20/2026",
-  "report_file": "TUPSS PSO Course Completions-11 20 26.xlsx",
-  "generated_at": "2026-11-27T12:00:06.009431",
-  "total_learners": 3033,
+  "report_date": "12/04/2026",
+  "report_file": "TUPSS PSO Course Completions-12 04 26.xlsx",
+  "generated_at": "2026-12-04T12:17:37.938073",
+  "total_learners": 3041,
   "learners": {
     "aosaucedo@icloud.com": {
       "name": "A. Oscar Saucedo",
@@ -599,7 +599,8 @@
     },
     "amishapatel0527@gmail.com": {
       "name": "Amisha Patel",
-      "completed": 2
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "store7992@theupsstore.com": {
       "name": "Amit Dhungana",
@@ -865,6 +866,10 @@
       "name": "andrew Geramian",
       "completed": 14,
       "completion_date": "08/09/2024"
+    },
+    "store7277@theupsstore.com": {
+      "name": "Andrew Griffith",
+      "completed": 0
     },
     "ajhoffman77@gmail.com": {
       "name": "Andrew Hoffman",
@@ -1296,7 +1301,8 @@
     },
     "owner3133@theupsstore.com": {
       "name": "Ashwin Spencer",
-      "completed": 7
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "store7750@theupsstore.com": {
       "name": "Asif Hossain",
@@ -3328,7 +3334,8 @@
     },
     "ddouglas6574@theupsstore.com": {
       "name": "Denise Douglas",
-      "completed": 6
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "denish.j.patel@gmail.com": {
       "name": "Denish Patel",
@@ -3403,7 +3410,8 @@
     },
     "store7978@theupsstore.com": {
       "name": "Dewayne Bolden",
-      "completed": 6
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "store4496@theupsstore.com": {
       "name": "Dexter Herring",
@@ -3634,7 +3642,8 @@
     },
     "dorendra@gmail.com": {
       "name": "Dorendra Adhikari",
-      "completed": 6
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "douglas_graf@yahoo.com": {
       "name": "Doug Graf",
@@ -3871,7 +3880,8 @@
     },
     "store4022@theupsstore.com": {
       "name": "Ellada Azariah",
-      "completed": 1
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "ellisknick@gmail.com": {
       "name": "Ellis Knickerbocker",
@@ -4029,6 +4039,10 @@
       "name": "Esteban Koffsmon",
       "completed": 14,
       "completion_date": "06/15/2023"
+    },
+    "estersabry@yahoo.com": {
+      "name": "Ester Sammy",
+      "completed": 0
     },
     "pokethan@gmail.com": {
       "name": "Ethan Chong",
@@ -4304,6 +4318,10 @@
       "completion_date": "02/05/2025"
     },
     "gerrihutson@comcast.net": {
+      "name": "Gerri Hutson",
+      "completed": 2
+    },
+    "officescience1@gmail.com": {
       "name": "Gerri Hutson",
       "completed": 2
     },
@@ -5368,7 +5386,7 @@
     },
     "store4400@theupsstore.com": {
       "name": "Jasjit Singh",
-      "completed": 0
+      "completed": 1
     },
     "store4400@thupsstore.com": {
       "name": "Jasjit Singh",
@@ -5464,7 +5482,8 @@
     },
     "store1599@theupsstore.com": {
       "name": "Jason Wingo",
-      "completed": 3
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "jbrah@printshopaz.com": {
       "name": "Jaspreet Brah",
@@ -5609,6 +5628,10 @@
     "store4138@theupsstore.com": {
       "name": "Jean Viel",
       "completed": 3
+    },
+    "jemacoproducts@gmail.com": {
+      "name": "Jeanine Mayers",
+      "completed": 2
     },
     "jeanneccashman@gmail.com": {
       "name": "Jeanne Cashman",
@@ -5902,7 +5925,7 @@
     },
     "jessicanissley@upsstore.com": {
       "name": "Jessica Nissley",
-      "completed": 1
+      "completed": 7
     },
     "jessicalroseland@gmail.com": {
       "name": "Jessica Roseland",
@@ -6223,6 +6246,10 @@
       "name": "John Hawthorne",
       "completed": 14,
       "completion_date": "08/15/2023"
+    },
+    "john@kabelinups.com": {
+      "name": "John Holland",
+      "completed": 0
     },
     "store5600@theupsstore.com": {
       "name": "John Horner",
@@ -6558,7 +6585,8 @@
     },
     "jbpatel@presby.edu": {
       "name": "Joy Patel",
-      "completed": 6
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "store6717@theupsstore.com": {
       "name": "Joy Patton",
@@ -6882,7 +6910,7 @@
     },
     "patelkrish247@gmail.com": {
       "name": "KARISHMA Patel",
-      "completed": 0
+      "completed": 10
     },
     "store3398@theupsstore.com": {
       "name": "Karl Karkaria",
@@ -7275,7 +7303,7 @@
     },
     "valley.tupssgm@gmail.com": {
       "name": "Khayllia Harrell",
-      "completed": 2
+      "completed": 5
     },
     "store2586@theupsstore.com": {
       "name": "Khurshed Tengra",
@@ -8565,7 +8593,7 @@
     },
     "mattganey@gmail.com": {
       "name": "Matthew Ganey",
-      "completed": 0
+      "completed": 1
     },
     "store0591@theupsstore.com": {
       "name": "Matthew Garner",
@@ -9784,6 +9812,10 @@
       "completed": 14,
       "completion_date": "01/01/2023"
     },
+    "store8230@theupsstore.com": {
+      "name": "Nimesh Patel",
+      "completed": 2
+    },
     "mrandmrspatelllc@gmail.com": {
       "name": "Nimisha Patel",
       "completed": 1
@@ -10082,7 +10114,8 @@
     },
     "store2767@protonmail.com": {
       "name": "Parth Patel",
-      "completed": 2
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "store4593@theupsstore.com": {
       "name": "Parth Patel",
@@ -10441,6 +10474,10 @@
       "completed": 14,
       "completion_date": "10/03/2025"
     },
+    "praveen.ghimire7@gmail.com": {
+      "name": "Praveen Ghimire",
+      "completed": 0
+    },
     "store7236@theupsstore.com": {
       "name": "Pravnish Patel",
       "completed": 14,
@@ -10763,6 +10800,10 @@
       "name": "Rao Umarkhan",
       "completed": 14,
       "completion_date": "11/27/2022"
+    },
+    "owner0090@theupsstore.com": {
+      "name": "Rapan Upreti",
+      "completed": 0
     },
     "rholland@upsstore.com": {
       "name": "Raphael Holland",
@@ -11983,7 +12024,7 @@
     },
     "saumyamkothari@gmail.com": {
       "name": "Saumya Kothari",
-      "completed": 3
+      "completed": 5
     },
     "sbeddia@upsstore.com": {
       "name": "Scott Beddia",
@@ -14051,7 +14092,8 @@
     },
     "haiderjee@gmail.com": {
       "name": "Waqar Haider",
-      "completed": 3
+      "completed": 14,
+      "completion_date": "12/04/2026"
     },
     "wreed@upsstore.com": {
       "name": "Wayne Reed",
