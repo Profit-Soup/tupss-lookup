@@ -1,8 +1,8 @@
 {
-  "report_date": "12/04/2026",
-  "report_file": "TUPSS PSO Course Completions-12 04 26.xlsx",
-  "generated_at": "2026-12-04T12:17:37.938073",
-  "total_learners": 3041,
+  "report_date": "12/11/2026",
+  "report_file": "TUPSS PSO Course Completions-12 11 26.xlsx",
+  "generated_at": "2026-12-11T15:24:23.262135",
+  "total_learners": 3049,
   "learners": {
     "aosaucedo@icloud.com": {
       "name": "A. Oscar Saucedo",
@@ -601,6 +601,10 @@
       "name": "Amisha Patel",
       "completed": 14,
       "completion_date": "12/04/2026"
+    },
+    "bhumivegasllc@gmail.com": {
+      "name": "Amit Arora",
+      "completed": 7
     },
     "store7992@theupsstore.com": {
       "name": "Amit Dhungana",
@@ -2081,7 +2085,7 @@
     },
     "owner3131@theupsstore.com": {
       "name": "Bryan Moore",
-      "completed": 3
+      "completed": 4
     },
     "bryansimons@upsstore.com": {
       "name": "Bryan Simons",
@@ -2131,6 +2135,10 @@
       "name": "Caleb Soong",
       "completed": 14,
       "completion_date": "12/14/2021"
+    },
+    "store2793@theupsstore.com": {
+      "name": "Calvin Chandler",
+      "completed": 0
     },
     "lanetrogdon@upsstore.com": {
       "name": "Calvin Trogdon",
@@ -4042,7 +4050,8 @@
     },
     "estersabry@yahoo.com": {
       "name": "Ester Sammy",
-      "completed": 0
+      "completed": 14,
+      "completion_date": "12/11/2026"
     },
     "pokethan@gmail.com": {
       "name": "Ethan Chong",
@@ -5311,6 +5320,11 @@
     "ups4102owner@gmail.com": {
       "name": "Jamieson Egbert",
       "completed": 2
+    },
+    "jhashimi@upsstore.com": {
+      "name": "Jamil Hashimi",
+      "completed": 14,
+      "completion_date": "12/11/2026"
     },
     "store5940@theupsstore.com": {
       "name": "Jamillah Ferguson",
@@ -9337,7 +9351,8 @@
     },
     "store6195@theupsstore.com": {
       "name": "Monish Patel",
-      "completed": 0
+      "completed": 14,
+      "completion_date": "12/11/2026"
     },
     "monishakumar@upsstore.com": {
       "name": "Monisha Kumar",
@@ -9392,6 +9407,11 @@
       "name": "Muhammad Khan",
       "completed": 14,
       "completion_date": "10/15/2023"
+    },
+    "owner7213@theupsstore.com": {
+      "name": "Muhammad Nuhaily",
+      "completed": 14,
+      "completion_date": "12/11/2026"
     },
     "shahrukh876@yahoo.com": {
       "name": "Muhammad Tariq",
@@ -11897,6 +11917,11 @@
       "completed": 14,
       "completion_date": "08/15/2023"
     },
+    "sapandeepkahlon@gmail.com": {
+      "name": "Sapandeep Kahlon",
+      "completed": 14,
+      "completion_date": "12/11/2026"
+    },
     "store7785@theupsstore.com": {
       "name": "Sara Andrews",
       "completed": 14,
@@ -11982,7 +12007,7 @@
     },
     "satindersrandhawa@gmail.com": {
       "name": "Satinder Randhawa",
-      "completed": 2
+      "completed": 7
     },
     "store5264@theupsstore.com": {
       "name": "Satinder Randhawa",
@@ -12024,7 +12049,7 @@
     },
     "saumyamkothari@gmail.com": {
       "name": "Saumya Kothari",
-      "completed": 5
+      "completed": 6
     },
     "sbeddia@upsstore.com": {
       "name": "Scott Beddia",
@@ -12516,6 +12541,11 @@
     "silvikamran@msn.com": {
       "name": "Silvi Zahra",
       "completed": 1
+    },
+    "sdragu@upsstore.com": {
+      "name": "Silviu Dragu",
+      "completed": 14,
+      "completion_date": "12/11/2026"
     },
     "owner5393@theupsstore.com": {
       "name": "Simarjeet Sidhu",
@@ -13736,6 +13766,10 @@
       "completed": 14,
       "completion_date": "06/16/2022"
     },
+    "vcain46@icloud.com": {
+      "name": "Valerie Cain",
+      "completed": 1
+    },
     "store2919@theupsstore.com": {
       "name": "Valerie Howard",
       "completed": 14,
@@ -13801,6 +13835,10 @@
       "name": "Vasundhra Kataria",
       "completed": 14,
       "completion_date": "08/01/2022"
+    },
+    "store6007@theupsstore.com": {
+      "name": "Venkat Chintalapalli",
+      "completed": 0
     },
     "v.phillips62@sbcglobal.net": {
       "name": "Vera Phillips",
